@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neuro Decoding Model Implementation"
+  short_description: "Reproducible neuro-signal model build and refactor"
+  default_prompt: "Use $neuro-decoding-encoding-model-implementation to implement or refactor a neuro-signal encoding/decoding model with reproducible training and evaluation."
